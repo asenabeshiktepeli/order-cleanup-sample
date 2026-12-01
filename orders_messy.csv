@@ -1,0 +1,66 @@
+order_id,order_date,customer,email,phone,country,product,qty,amount,status
+A1001,12.10.2026,  liam  KELLER ,Liam.Keller@example.com,+44 7700 900174,DE,Linen Tote,1,GBP 27.94,Shipped
+A1002,21.11.2026,Daniel  Rivera,Daniel.Rivera at example.com,07700-900-946,germany,Notebook A5,one,$19.5,shipped
+A1003,2026-11-18,  mia  KELLER ,Mia.Keller at example.com,(555) 010-2929,United Kingdom,Notebook A5,2 ,EUR 156.23,Shipped
+A1004,25/06/2026,Mia  Rivera,Mia.Rivera@example.com,,germany,Wool Scarf,3,$77.55,delivered
+A1005,20.02.2026,  mark  REED ,Mark.Reed at example.com,(555) 010-8353,DE,Wool Scarf,2,$183.66,refunded
+A1006,23/06/2026,Nora  Stone,Nora.Stone@example.com,(555) 010-6140,germany,Wool Scarf,1,EUR 202.87,refunded
+A1007,Jul 23 2026,Mark  Stone, Mark.Stone@example.com ,(555) 010-8301,UK,Wool Scarf,3,46.99,refunded
+A1008,28.08.2026,  ayla  NOVAK ,AYLA.NOVAK@EXAMPLE.COM,,uk ,Wool Scarf,one,$135.47,Pending
+A1009,2026-02-05,Mia  Hughes,Mia.Hughes at example.com,07700-900-799,uk ,Linen Tote,2,10.80 USD,SHIPPED
+A1010,05.12.2026,Emma Hughes,EMMA.HUGHES@EXAMPLE.COM,(555) 010-7049,Germany,Notebook A5,one,GBP 100.35,Shipped
+A1011,04.06.2026,Jack Frost,JACK.FROST@EXAMPLE.COM,07700-900-313,United Kingdom,Ceramic Mug,2 ,43.09,pending
+A1012,Oct 12 2026,Oscar Stone,OSCAR.STONE@EXAMPLE.COM,(555) 010-3433,Germany,Ceramic Mug,1,GBP 204.95,refunded
+A1013,2026-12-16,Jack Hughes,JACK.HUGHES@EXAMPLE.COM,(555) 010-6613,DE,Ceramic Mug,2,228.63 USD,pending
+A1014,2026-06-17,Sofia Cole, Sofia.Cole@example.com ,(555) 010-2491,United States,Linen Tote,2 ,133.64 USD,pending
+A1015,Aug 17 2026,Daniel Reed,DANIEL.REED@EXAMPLE.COM,07700-900-510,UK,Ceramic Mug,3,$117.56,canceled
+A1016,2026-08-08,Liam  Marsh, Liam.Marsh@example.com ,+44 7700 900473,United States,Linen Tote,one,152.78 USD,shipped
+A1017,2026-12-26,Jack  Doyle,Jack.Doyle@example.com,,Germany,Linen Tote,one,EUR 191.08,Shipped
+A1018,01/03/2026,  nora  MARSH ,Nora.Marsh@example.com,07700-900-262,uk ,Notebook A5,2 ,"235,43",pending
+A1019,2026-04-14,Sofia  Cole,SOFIA.COLE@EXAMPLE.COM,07700-900-114,UK,Soy Candle,2,$75.97,canceled
+A1020,15/11/2026,Liam  Hughes,Liam.Hughes at example.com,(555) 010-1997,DE,Linen Tote,2 ,43.23 USD,shipped
+A1021,05.08.2026,Jack  Keller,Jack.Keller@example.com,07700-900-918,DE,Ceramic Mug,3,166.30 USD,cancelled
+A1022,25/02/2026,Jack  Rivera,Jack.Rivera@example.com,+44 7700 900354,DE,Ceramic Mug,1,110.83 USD,cancelled
+A1023,Apr 17 2026,Oscar Cole, Oscar.Cole@example.com ,,DE,Linen Tote,one,39.82,Pending
+A1024,2026-02-26,Jack Doyle,JACK.DOYLE@EXAMPLE.COM,(555) 010-4484,United States,Linen Tote,3,GBP 212.82,delivered
+A1025,23/07/2026,  mark  FROST ,MARK.FROST@EXAMPLE.COM,07700-900-952,United States,Wool Scarf,2,90.73,pending
+A1021,05.08.2026,Jack  Keller,Jack.Keller@example.com,07700-900-918,DE,Ceramic Mug,3,166.30 USD,refunded
+A1026,Sep 11 2026,Ayla  Doyle,Ayla.Doyle at example.com,,DE,Ceramic Mug,1,$236.54,Shipped
+A1027,Jul 27 2026,  mark  HUGHES ,Mark.Hughes@example.com,07700-900-285,us,Linen Tote,2 ,221.25 USD,refunded
+A1028,03.05.2026,  liam  RIVERA ,Liam.Rivera@example.com,,United Kingdom,Soy Candle,1,$149.1,Shipped
+A1029,20.03.2026,  emma  RIVERA ,Emma.Rivera@example.com,(555) 010-7844,DE,Linen Tote,1,EUR 232.86,shipped
+A1030,2026-09-15,  sofia  NOVAK , Sofia.Novak@example.com ,(555) 010-4372,USA,Soy Candle,1,238.72,shipped
+A1031,04/11/2026,Ayla  Cole,AYLA.COLE@EXAMPLE.COM,,Germany,Notebook A5,one,EUR 233.11,delivered
+A1032,Feb 1 2026,Daniel Doyle,DANIEL.DOYLE@EXAMPLE.COM,07700-900-455,us,Linen Tote,1,GBP 27.60,cancelled
+A1033,09.08.2026,Emma Reed, Emma.Reed@example.com ,07700-900-570,USA,Soy Candle,3,233.65 USD,pending
+A1034,13/02/2026,  daniel  STONE ,DANIEL.STONE@EXAMPLE.COM,(555) 010-1017,USA,Notebook A5,2,65.58,Shipped
+A1035,2026-05-10,Emma Rivera,Emma.Rivera at example.com,+44 7700 900700,United Kingdom,Notebook A5,2 ,$205.95,canceled
+A1036,27/12/2026,Nora  Doyle,Nora.Doyle at example.com,+44 7700 900253,DE,Linen Tote,2 ,182.67 USD,shipped
+A1037,13.08.2026,Oscar Novak,Oscar.Novak@example.com,+44 7700 900142,UK,Notebook A5,2,121.52,refunded
+A1038,Feb 9 2026,Mark  Cole,Mark.Cole@example.com,,U.K.,Linen Tote,2,GBP 179.64,refunded
+A1039,Mar 20 2026,  nora  RIVERA , Nora.Rivera@example.com ,+44 7700 900885,USA,Soy Candle,2 ,139.72,refunded
+,,,,,,,,,
+A1040,Sep 23 2026,  ayla  MARSH ,Ayla.Marsh@example.com,(555) 010-9021,Germany,Wool Scarf,one,185.98 USD,delivered
+A1041,2026-07-09,  emma  RIVERA ,Emma.Rivera@example.com,,U.K.,Ceramic Mug,2 ,"28,95",cancelled
+A1042,16/08/2026,Emma Doyle, Emma.Doyle@example.com ,07700-900-820,UK,Linen Tote,1,"228,39",refunded
+A1043,04.06.2026,Nora  Hughes,NORA.HUGHES@EXAMPLE.COM,(555) 010-7162,United States,Soy Candle,one,$35.85,shipped
+A1044,14.05.2026,  emma  HUGHES ,Emma.Hughes@example.com,(555) 010-2251,USA,Ceramic Mug,1,EUR 201.64,SHIPPED
+A1045,01/11/2026,  daniel  HUGHES , Daniel.Hughes@example.com ,,DE,Notebook A5,2,174.94,Pending
+A1046,Jul 16 2026,Jack Reed, Jack.Reed@example.com ,07700-900-150,USA,Soy Candle,3,"179,46",Delivered 
+A1047,2026-11-06,  nora  NOVAK ,Nora.Novak at example.com,+44 7700 900670,United Kingdom,Linen Tote,2 ,GBP 218.18,cancelled
+A1048,2026-02-08,  daniel  MARSH ,Daniel.Marsh at example.com,07700-900-242,United States,Notebook A5,1,EUR 82.07,Delivered 
+A1049,May 13 2026,Oscar Novak,Oscar.Novak at example.com,07700-900-523,UK,Wool Scarf,3,EUR 141.23,SHIPPED
+A1050,13/11/2026,Mia  Cole,MIA.COLE@EXAMPLE.COM,,us,Soy Candle,1,GBP 37.52,refunded
+A1051,15.04.2026,Oscar Marsh,Oscar.Marsh@example.com,,U.K.,Linen Tote,2,"129,19",Shipped
+A1052,Jan 19 2026,Jack  Rivera,Jack.Rivera@example.com,07700-900-901,uk ,Soy Candle,2 ,"155,62",Shipped
+A1053,Sep 1 2026,  mark  RIVERA ,MARK.RIVERA@EXAMPLE.COM,+44 7700 900497,Germany,Soy Candle,3,$157.54,refunded
+,,,,,,,,,
+A1054,01/04/2026,Mia  Novak,MIA.NOVAK@EXAMPLE.COM,+44 7700 900129,us,Ceramic Mug,3,GBP 60.86,pending
+A1055,Jan 7 2026,Daniel Marsh, Daniel.Marsh@example.com ,,DE,Ceramic Mug,2,$123.0,Delivered 
+A1056,2026-08-20,  daniel  NOVAK ,DANIEL.NOVAK@EXAMPLE.COM,+44 7700 900371,U.K.,Wool Scarf,one,219.21,canceled
+A1057,02.12.2026,Sofia Frost,SOFIA.FROST@EXAMPLE.COM,,uk ,Wool Scarf,one,EUR 216.37,Shipped
+A1058,02/05/2026,  mark  KELLER ,MARK.KELLER@EXAMPLE.COM,,United States,Soy Candle,one,47.27,Shipped
+A1059,12/05/2026,  emma  RIVERA ,Emma.Rivera at example.com,,United Kingdom,Ceramic Mug,one,53.41 USD,refunded
+A1060,26/11/2026,  daniel  DOYLE ,Daniel.Doyle at example.com,07700-900-746,UK,Wool Scarf,1,115.66,Delivered 
+A1004,25/06/2026,Mia  Rivera,Mia.Rivera@example.com,,germany,Wool Scarf,3,$77.55,delivered
+A1011,04.06.2026,Jack Frost,JACK.FROST@EXAMPLE.COM,07700-900-313,United Kingdom,Ceramic Mug,2 ,43.09,pending

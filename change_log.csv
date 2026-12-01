@@ -1,0 +1,340 @@
+row,order_id,column,old,new,rule
+2,A1001,customer,  liam  KELLER ,liam KELLER,trim spaces
+3,A1002,customer,Daniel  Rivera,Daniel Rivera,trim spaces
+4,A1003,customer,  mia  KELLER ,mia KELLER,trim spaces
+5,A1004,customer,Mia  Rivera,Mia Rivera,trim spaces
+6,A1005,customer,  mark  REED ,mark REED,trim spaces
+7,A1006,customer,Nora  Stone,Nora Stone,trim spaces
+8,A1007,customer,Mark  Stone,Mark Stone,trim spaces
+9,A1008,customer,  ayla  NOVAK ,ayla NOVAK,trim spaces
+10,A1009,customer,Mia  Hughes,Mia Hughes,trim spaces
+17,A1016,customer,Liam  Marsh,Liam Marsh,trim spaces
+18,A1017,customer,Jack  Doyle,Jack Doyle,trim spaces
+19,A1018,customer,  nora  MARSH ,nora MARSH,trim spaces
+20,A1019,customer,Sofia  Cole,Sofia Cole,trim spaces
+21,A1020,customer,Liam  Hughes,Liam Hughes,trim spaces
+22,A1021,customer,Jack  Keller,Jack Keller,trim spaces
+23,A1022,customer,Jack  Rivera,Jack Rivera,trim spaces
+26,A1025,customer,  mark  FROST ,mark FROST,trim spaces
+27,A1021,customer,Jack  Keller,Jack Keller,trim spaces
+28,A1026,customer,Ayla  Doyle,Ayla Doyle,trim spaces
+29,A1027,customer,  mark  HUGHES ,mark HUGHES,trim spaces
+30,A1028,customer,  liam  RIVERA ,liam RIVERA,trim spaces
+31,A1029,customer,  emma  RIVERA ,emma RIVERA,trim spaces
+32,A1030,customer,  sofia  NOVAK ,sofia NOVAK,trim spaces
+33,A1031,customer,Ayla  Cole,Ayla Cole,trim spaces
+36,A1034,customer,  daniel  STONE ,daniel STONE,trim spaces
+38,A1036,customer,Nora  Doyle,Nora Doyle,trim spaces
+40,A1038,customer,Mark  Cole,Mark Cole,trim spaces
+41,A1039,customer,  nora  RIVERA ,nora RIVERA,trim spaces
+42,A1040,customer,  ayla  MARSH ,ayla MARSH,trim spaces
+43,A1041,customer,  emma  RIVERA ,emma RIVERA,trim spaces
+45,A1043,customer,Nora  Hughes,Nora Hughes,trim spaces
+46,A1044,customer,  emma  HUGHES ,emma HUGHES,trim spaces
+47,A1045,customer,  daniel  HUGHES ,daniel HUGHES,trim spaces
+49,A1047,customer,  nora  NOVAK ,nora NOVAK,trim spaces
+50,A1048,customer,  daniel  MARSH ,daniel MARSH,trim spaces
+52,A1050,customer,Mia  Cole,Mia Cole,trim spaces
+54,A1052,customer,Jack  Rivera,Jack Rivera,trim spaces
+55,A1053,customer,  mark  RIVERA ,mark RIVERA,trim spaces
+56,A1054,customer,Mia  Novak,Mia Novak,trim spaces
+58,A1056,customer,  daniel  NOVAK ,daniel NOVAK,trim spaces
+60,A1058,customer,  mark  KELLER ,mark KELLER,trim spaces
+61,A1059,customer,  emma  RIVERA ,emma RIVERA,trim spaces
+62,A1060,customer,  daniel  DOYLE ,daniel DOYLE,trim spaces
+63,A1004,customer,Mia  Rivera,Mia Rivera,trim spaces
+8,A1007,email, Mark.Stone@example.com ,Mark.Stone@example.com,trim spaces
+15,A1014,email, Sofia.Cole@example.com ,Sofia.Cole@example.com,trim spaces
+17,A1016,email, Liam.Marsh@example.com ,Liam.Marsh@example.com,trim spaces
+24,A1023,email, Oscar.Cole@example.com ,Oscar.Cole@example.com,trim spaces
+32,A1030,email, Sofia.Novak@example.com ,Sofia.Novak@example.com,trim spaces
+35,A1033,email, Emma.Reed@example.com ,Emma.Reed@example.com,trim spaces
+41,A1039,email, Nora.Rivera@example.com ,Nora.Rivera@example.com,trim spaces
+44,A1042,email, Emma.Doyle@example.com ,Emma.Doyle@example.com,trim spaces
+47,A1045,email, Daniel.Hughes@example.com ,Daniel.Hughes@example.com,trim spaces
+48,A1046,email, Jack.Reed@example.com ,Jack.Reed@example.com,trim spaces
+57,A1055,email, Daniel.Marsh@example.com ,Daniel.Marsh@example.com,trim spaces
+9,A1008,country,uk ,uk,trim spaces
+10,A1009,country,uk ,uk,trim spaces
+19,A1018,country,uk ,uk,trim spaces
+54,A1052,country,uk ,uk,trim spaces
+59,A1057,country,uk ,uk,trim spaces
+4,A1003,qty,2 ,2,trim spaces
+12,A1011,qty,2 ,2,trim spaces
+15,A1014,qty,2 ,2,trim spaces
+19,A1018,qty,2 ,2,trim spaces
+21,A1020,qty,2 ,2,trim spaces
+29,A1027,qty,2 ,2,trim spaces
+37,A1035,qty,2 ,2,trim spaces
+38,A1036,qty,2 ,2,trim spaces
+41,A1039,qty,2 ,2,trim spaces
+43,A1041,qty,2 ,2,trim spaces
+49,A1047,qty,2 ,2,trim spaces
+54,A1052,qty,2 ,2,trim spaces
+64,A1011,qty,2 ,2,trim spaces
+48,A1046,status,Delivered ,Delivered,trim spaces
+50,A1048,status,Delivered ,Delivered,trim spaces
+57,A1055,status,Delivered ,Delivered,trim spaces
+62,A1060,status,Delivered ,Delivered,trim spaces
+2,A1001,customer,liam KELLER,Liam Keller,name to Title Case
+4,A1003,customer,mia KELLER,Mia Keller,name to Title Case
+6,A1005,customer,mark REED,Mark Reed,name to Title Case
+9,A1008,customer,ayla NOVAK,Ayla Novak,name to Title Case
+19,A1018,customer,nora MARSH,Nora Marsh,name to Title Case
+26,A1025,customer,mark FROST,Mark Frost,name to Title Case
+29,A1027,customer,mark HUGHES,Mark Hughes,name to Title Case
+30,A1028,customer,liam RIVERA,Liam Rivera,name to Title Case
+31,A1029,customer,emma RIVERA,Emma Rivera,name to Title Case
+32,A1030,customer,sofia NOVAK,Sofia Novak,name to Title Case
+36,A1034,customer,daniel STONE,Daniel Stone,name to Title Case
+41,A1039,customer,nora RIVERA,Nora Rivera,name to Title Case
+42,A1040,customer,ayla MARSH,Ayla Marsh,name to Title Case
+43,A1041,customer,emma RIVERA,Emma Rivera,name to Title Case
+46,A1044,customer,emma HUGHES,Emma Hughes,name to Title Case
+47,A1045,customer,daniel HUGHES,Daniel Hughes,name to Title Case
+49,A1047,customer,nora NOVAK,Nora Novak,name to Title Case
+50,A1048,customer,daniel MARSH,Daniel Marsh,name to Title Case
+55,A1053,customer,mark RIVERA,Mark Rivera,name to Title Case
+58,A1056,customer,daniel NOVAK,Daniel Novak,name to Title Case
+60,A1058,customer,mark KELLER,Mark Keller,name to Title Case
+61,A1059,customer,emma RIVERA,Emma Rivera,name to Title Case
+62,A1060,customer,daniel DOYLE,Daniel Doyle,name to Title Case
+2,A1001,email,Liam.Keller@example.com,liam.keller@example.com,email lowercase / ' at ' to @
+3,A1002,email,Daniel.Rivera at example.com,daniel.rivera@example.com,email lowercase / ' at ' to @
+4,A1003,email,Mia.Keller at example.com,mia.keller@example.com,email lowercase / ' at ' to @
+5,A1004,email,Mia.Rivera@example.com,mia.rivera@example.com,email lowercase / ' at ' to @
+6,A1005,email,Mark.Reed at example.com,mark.reed@example.com,email lowercase / ' at ' to @
+7,A1006,email,Nora.Stone@example.com,nora.stone@example.com,email lowercase / ' at ' to @
+8,A1007,email,Mark.Stone@example.com,mark.stone@example.com,email lowercase / ' at ' to @
+9,A1008,email,AYLA.NOVAK@EXAMPLE.COM,ayla.novak@example.com,email lowercase / ' at ' to @
+10,A1009,email,Mia.Hughes at example.com,mia.hughes@example.com,email lowercase / ' at ' to @
+11,A1010,email,EMMA.HUGHES@EXAMPLE.COM,emma.hughes@example.com,email lowercase / ' at ' to @
+12,A1011,email,JACK.FROST@EXAMPLE.COM,jack.frost@example.com,email lowercase / ' at ' to @
+13,A1012,email,OSCAR.STONE@EXAMPLE.COM,oscar.stone@example.com,email lowercase / ' at ' to @
+14,A1013,email,JACK.HUGHES@EXAMPLE.COM,jack.hughes@example.com,email lowercase / ' at ' to @
+15,A1014,email,Sofia.Cole@example.com,sofia.cole@example.com,email lowercase / ' at ' to @
+16,A1015,email,DANIEL.REED@EXAMPLE.COM,daniel.reed@example.com,email lowercase / ' at ' to @
+17,A1016,email,Liam.Marsh@example.com,liam.marsh@example.com,email lowercase / ' at ' to @
+18,A1017,email,Jack.Doyle@example.com,jack.doyle@example.com,email lowercase / ' at ' to @
+19,A1018,email,Nora.Marsh@example.com,nora.marsh@example.com,email lowercase / ' at ' to @
+20,A1019,email,SOFIA.COLE@EXAMPLE.COM,sofia.cole@example.com,email lowercase / ' at ' to @
+21,A1020,email,Liam.Hughes at example.com,liam.hughes@example.com,email lowercase / ' at ' to @
+22,A1021,email,Jack.Keller@example.com,jack.keller@example.com,email lowercase / ' at ' to @
+23,A1022,email,Jack.Rivera@example.com,jack.rivera@example.com,email lowercase / ' at ' to @
+24,A1023,email,Oscar.Cole@example.com,oscar.cole@example.com,email lowercase / ' at ' to @
+25,A1024,email,JACK.DOYLE@EXAMPLE.COM,jack.doyle@example.com,email lowercase / ' at ' to @
+26,A1025,email,MARK.FROST@EXAMPLE.COM,mark.frost@example.com,email lowercase / ' at ' to @
+27,A1021,email,Jack.Keller@example.com,jack.keller@example.com,email lowercase / ' at ' to @
+28,A1026,email,Ayla.Doyle at example.com,ayla.doyle@example.com,email lowercase / ' at ' to @
+29,A1027,email,Mark.Hughes@example.com,mark.hughes@example.com,email lowercase / ' at ' to @
+30,A1028,email,Liam.Rivera@example.com,liam.rivera@example.com,email lowercase / ' at ' to @
+31,A1029,email,Emma.Rivera@example.com,emma.rivera@example.com,email lowercase / ' at ' to @
+32,A1030,email,Sofia.Novak@example.com,sofia.novak@example.com,email lowercase / ' at ' to @
+33,A1031,email,AYLA.COLE@EXAMPLE.COM,ayla.cole@example.com,email lowercase / ' at ' to @
+34,A1032,email,DANIEL.DOYLE@EXAMPLE.COM,daniel.doyle@example.com,email lowercase / ' at ' to @
+35,A1033,email,Emma.Reed@example.com,emma.reed@example.com,email lowercase / ' at ' to @
+36,A1034,email,DANIEL.STONE@EXAMPLE.COM,daniel.stone@example.com,email lowercase / ' at ' to @
+37,A1035,email,Emma.Rivera at example.com,emma.rivera@example.com,email lowercase / ' at ' to @
+38,A1036,email,Nora.Doyle at example.com,nora.doyle@example.com,email lowercase / ' at ' to @
+39,A1037,email,Oscar.Novak@example.com,oscar.novak@example.com,email lowercase / ' at ' to @
+40,A1038,email,Mark.Cole@example.com,mark.cole@example.com,email lowercase / ' at ' to @
+41,A1039,email,Nora.Rivera@example.com,nora.rivera@example.com,email lowercase / ' at ' to @
+42,A1040,email,Ayla.Marsh@example.com,ayla.marsh@example.com,email lowercase / ' at ' to @
+43,A1041,email,Emma.Rivera@example.com,emma.rivera@example.com,email lowercase / ' at ' to @
+44,A1042,email,Emma.Doyle@example.com,emma.doyle@example.com,email lowercase / ' at ' to @
+45,A1043,email,NORA.HUGHES@EXAMPLE.COM,nora.hughes@example.com,email lowercase / ' at ' to @
+46,A1044,email,Emma.Hughes@example.com,emma.hughes@example.com,email lowercase / ' at ' to @
+47,A1045,email,Daniel.Hughes@example.com,daniel.hughes@example.com,email lowercase / ' at ' to @
+48,A1046,email,Jack.Reed@example.com,jack.reed@example.com,email lowercase / ' at ' to @
+49,A1047,email,Nora.Novak at example.com,nora.novak@example.com,email lowercase / ' at ' to @
+50,A1048,email,Daniel.Marsh at example.com,daniel.marsh@example.com,email lowercase / ' at ' to @
+51,A1049,email,Oscar.Novak at example.com,oscar.novak@example.com,email lowercase / ' at ' to @
+52,A1050,email,MIA.COLE@EXAMPLE.COM,mia.cole@example.com,email lowercase / ' at ' to @
+53,A1051,email,Oscar.Marsh@example.com,oscar.marsh@example.com,email lowercase / ' at ' to @
+54,A1052,email,Jack.Rivera@example.com,jack.rivera@example.com,email lowercase / ' at ' to @
+55,A1053,email,MARK.RIVERA@EXAMPLE.COM,mark.rivera@example.com,email lowercase / ' at ' to @
+56,A1054,email,MIA.NOVAK@EXAMPLE.COM,mia.novak@example.com,email lowercase / ' at ' to @
+57,A1055,email,Daniel.Marsh@example.com,daniel.marsh@example.com,email lowercase / ' at ' to @
+58,A1056,email,DANIEL.NOVAK@EXAMPLE.COM,daniel.novak@example.com,email lowercase / ' at ' to @
+59,A1057,email,SOFIA.FROST@EXAMPLE.COM,sofia.frost@example.com,email lowercase / ' at ' to @
+60,A1058,email,MARK.KELLER@EXAMPLE.COM,mark.keller@example.com,email lowercase / ' at ' to @
+61,A1059,email,Emma.Rivera at example.com,emma.rivera@example.com,email lowercase / ' at ' to @
+62,A1060,email,Daniel.Doyle at example.com,daniel.doyle@example.com,email lowercase / ' at ' to @
+63,A1004,email,Mia.Rivera@example.com,mia.rivera@example.com,email lowercase / ' at ' to @
+64,A1011,email,JACK.FROST@EXAMPLE.COM,jack.frost@example.com,email lowercase / ' at ' to @
+2,A1001,country,DE,Germany,country standardised
+3,A1002,country,germany,Germany,country standardised
+5,A1004,country,germany,Germany,country standardised
+6,A1005,country,DE,Germany,country standardised
+7,A1006,country,germany,Germany,country standardised
+8,A1007,country,UK,United Kingdom,country standardised
+9,A1008,country,uk,United Kingdom,country standardised
+10,A1009,country,uk,United Kingdom,country standardised
+14,A1013,country,DE,Germany,country standardised
+16,A1015,country,UK,United Kingdom,country standardised
+19,A1018,country,uk,United Kingdom,country standardised
+20,A1019,country,UK,United Kingdom,country standardised
+21,A1020,country,DE,Germany,country standardised
+22,A1021,country,DE,Germany,country standardised
+23,A1022,country,DE,Germany,country standardised
+24,A1023,country,DE,Germany,country standardised
+27,A1021,country,DE,Germany,country standardised
+28,A1026,country,DE,Germany,country standardised
+29,A1027,country,us,United States,country standardised
+31,A1029,country,DE,Germany,country standardised
+32,A1030,country,USA,United States,country standardised
+34,A1032,country,us,United States,country standardised
+35,A1033,country,USA,United States,country standardised
+36,A1034,country,USA,United States,country standardised
+38,A1036,country,DE,Germany,country standardised
+39,A1037,country,UK,United Kingdom,country standardised
+40,A1038,country,U.K.,United Kingdom,country standardised
+41,A1039,country,USA,United States,country standardised
+43,A1041,country,U.K.,United Kingdom,country standardised
+44,A1042,country,UK,United Kingdom,country standardised
+46,A1044,country,USA,United States,country standardised
+47,A1045,country,DE,Germany,country standardised
+48,A1046,country,USA,United States,country standardised
+51,A1049,country,UK,United Kingdom,country standardised
+52,A1050,country,us,United States,country standardised
+53,A1051,country,U.K.,United Kingdom,country standardised
+54,A1052,country,uk,United Kingdom,country standardised
+56,A1054,country,us,United States,country standardised
+57,A1055,country,DE,Germany,country standardised
+58,A1056,country,U.K.,United Kingdom,country standardised
+59,A1057,country,uk,United Kingdom,country standardised
+62,A1060,country,UK,United Kingdom,country standardised
+63,A1004,country,germany,Germany,country standardised
+2,A1001,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+4,A1003,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+9,A1008,status,Pending,pending,status lowercase / 'cancelled' spelling
+10,A1009,status,SHIPPED,shipped,status lowercase / 'cancelled' spelling
+11,A1010,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+16,A1015,status,canceled,cancelled,status lowercase / 'cancelled' spelling
+18,A1017,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+20,A1019,status,canceled,cancelled,status lowercase / 'cancelled' spelling
+24,A1023,status,Pending,pending,status lowercase / 'cancelled' spelling
+28,A1026,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+30,A1028,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+36,A1034,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+37,A1035,status,canceled,cancelled,status lowercase / 'cancelled' spelling
+46,A1044,status,SHIPPED,shipped,status lowercase / 'cancelled' spelling
+47,A1045,status,Pending,pending,status lowercase / 'cancelled' spelling
+48,A1046,status,Delivered,delivered,status lowercase / 'cancelled' spelling
+50,A1048,status,Delivered,delivered,status lowercase / 'cancelled' spelling
+51,A1049,status,SHIPPED,shipped,status lowercase / 'cancelled' spelling
+53,A1051,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+54,A1052,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+57,A1055,status,Delivered,delivered,status lowercase / 'cancelled' spelling
+58,A1056,status,canceled,cancelled,status lowercase / 'cancelled' spelling
+59,A1057,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+60,A1058,status,Shipped,shipped,status lowercase / 'cancelled' spelling
+62,A1060,status,Delivered,delivered,status lowercase / 'cancelled' spelling
+3,A1002,qty,one,1,qty word to number
+9,A1008,qty,one,1,qty word to number
+11,A1010,qty,one,1,qty word to number
+17,A1016,qty,one,1,qty word to number
+18,A1017,qty,one,1,qty word to number
+24,A1023,qty,one,1,qty word to number
+33,A1031,qty,one,1,qty word to number
+42,A1040,qty,one,1,qty word to number
+45,A1043,qty,one,1,qty word to number
+58,A1056,qty,one,1,qty word to number
+59,A1057,qty,one,1,qty word to number
+60,A1058,qty,one,1,qty word to number
+61,A1059,qty,one,1,qty word to number
+2,A1001,amount,GBP 27.94,27.94,amount to number (currency split)
+3,A1002,amount,$19.5,19.50,amount to number (currency split)
+4,A1003,amount,EUR 156.23,156.23,amount to number (currency split)
+5,A1004,amount,$77.55,77.55,amount to number (currency split)
+6,A1005,amount,$183.66,183.66,amount to number (currency split)
+7,A1006,amount,EUR 202.87,202.87,amount to number (currency split)
+9,A1008,amount,$135.47,135.47,amount to number (currency split)
+10,A1009,amount,10.80 USD,10.80,amount to number (currency split)
+11,A1010,amount,GBP 100.35,100.35,amount to number (currency split)
+13,A1012,amount,GBP 204.95,204.95,amount to number (currency split)
+14,A1013,amount,228.63 USD,228.63,amount to number (currency split)
+15,A1014,amount,133.64 USD,133.64,amount to number (currency split)
+16,A1015,amount,$117.56,117.56,amount to number (currency split)
+17,A1016,amount,152.78 USD,152.78,amount to number (currency split)
+18,A1017,amount,EUR 191.08,191.08,amount to number (currency split)
+19,A1018,amount,"235,43",235.43,amount to number (currency split)
+20,A1019,amount,$75.97,75.97,amount to number (currency split)
+21,A1020,amount,43.23 USD,43.23,amount to number (currency split)
+22,A1021,amount,166.30 USD,166.30,amount to number (currency split)
+23,A1022,amount,110.83 USD,110.83,amount to number (currency split)
+25,A1024,amount,GBP 212.82,212.82,amount to number (currency split)
+27,A1021,amount,166.30 USD,166.30,amount to number (currency split)
+28,A1026,amount,$236.54,236.54,amount to number (currency split)
+29,A1027,amount,221.25 USD,221.25,amount to number (currency split)
+30,A1028,amount,$149.1,149.10,amount to number (currency split)
+31,A1029,amount,EUR 232.86,232.86,amount to number (currency split)
+33,A1031,amount,EUR 233.11,233.11,amount to number (currency split)
+34,A1032,amount,GBP 27.60,27.60,amount to number (currency split)
+35,A1033,amount,233.65 USD,233.65,amount to number (currency split)
+37,A1035,amount,$205.95,205.95,amount to number (currency split)
+38,A1036,amount,182.67 USD,182.67,amount to number (currency split)
+40,A1038,amount,GBP 179.64,179.64,amount to number (currency split)
+42,A1040,amount,185.98 USD,185.98,amount to number (currency split)
+43,A1041,amount,"28,95",28.95,amount to number (currency split)
+44,A1042,amount,"228,39",228.39,amount to number (currency split)
+45,A1043,amount,$35.85,35.85,amount to number (currency split)
+46,A1044,amount,EUR 201.64,201.64,amount to number (currency split)
+48,A1046,amount,"179,46",179.46,amount to number (currency split)
+49,A1047,amount,GBP 218.18,218.18,amount to number (currency split)
+50,A1048,amount,EUR 82.07,82.07,amount to number (currency split)
+51,A1049,amount,EUR 141.23,141.23,amount to number (currency split)
+52,A1050,amount,GBP 37.52,37.52,amount to number (currency split)
+53,A1051,amount,"129,19",129.19,amount to number (currency split)
+54,A1052,amount,"155,62",155.62,amount to number (currency split)
+55,A1053,amount,$157.54,157.54,amount to number (currency split)
+56,A1054,amount,GBP 60.86,60.86,amount to number (currency split)
+57,A1055,amount,$123.0,123.00,amount to number (currency split)
+59,A1057,amount,EUR 216.37,216.37,amount to number (currency split)
+61,A1059,amount,53.41 USD,53.41,amount to number (currency split)
+63,A1004,amount,$77.55,77.55,amount to number (currency split)
+2,A1001,order_date,12.10.2026,2026-10-12,date to YYYY-MM-DD
+3,A1002,order_date,21.11.2026,2026-11-21,date to YYYY-MM-DD
+5,A1004,order_date,25/06/2026,2026-06-25,date to YYYY-MM-DD
+6,A1005,order_date,20.02.2026,2026-02-20,date to YYYY-MM-DD
+7,A1006,order_date,23/06/2026,2026-06-23,date to YYYY-MM-DD
+8,A1007,order_date,Jul 23 2026,2026-07-23,date to YYYY-MM-DD
+9,A1008,order_date,28.08.2026,2026-08-28,date to YYYY-MM-DD
+11,A1010,order_date,05.12.2026,2026-12-05,date to YYYY-MM-DD
+12,A1011,order_date,04.06.2026,2026-06-04,date to YYYY-MM-DD
+13,A1012,order_date,Oct 12 2026,2026-10-12,date to YYYY-MM-DD
+16,A1015,order_date,Aug 17 2026,2026-08-17,date to YYYY-MM-DD
+21,A1020,order_date,15/11/2026,2026-11-15,date to YYYY-MM-DD
+22,A1021,order_date,05.08.2026,2026-08-05,date to YYYY-MM-DD
+23,A1022,order_date,25/02/2026,2026-02-25,date to YYYY-MM-DD
+24,A1023,order_date,Apr 17 2026,2026-04-17,date to YYYY-MM-DD
+26,A1025,order_date,23/07/2026,2026-07-23,date to YYYY-MM-DD
+27,A1021,order_date,05.08.2026,2026-08-05,date to YYYY-MM-DD
+28,A1026,order_date,Sep 11 2026,2026-09-11,date to YYYY-MM-DD
+29,A1027,order_date,Jul 27 2026,2026-07-27,date to YYYY-MM-DD
+30,A1028,order_date,03.05.2026,2026-05-03,date to YYYY-MM-DD
+31,A1029,order_date,20.03.2026,2026-03-20,date to YYYY-MM-DD
+34,A1032,order_date,Feb 1 2026,2026-02-01,date to YYYY-MM-DD
+35,A1033,order_date,09.08.2026,2026-08-09,date to YYYY-MM-DD
+36,A1034,order_date,13/02/2026,2026-02-13,date to YYYY-MM-DD
+38,A1036,order_date,27/12/2026,2026-12-27,date to YYYY-MM-DD
+39,A1037,order_date,13.08.2026,2026-08-13,date to YYYY-MM-DD
+40,A1038,order_date,Feb 9 2026,2026-02-09,date to YYYY-MM-DD
+41,A1039,order_date,Mar 20 2026,2026-03-20,date to YYYY-MM-DD
+42,A1040,order_date,Sep 23 2026,2026-09-23,date to YYYY-MM-DD
+44,A1042,order_date,16/08/2026,2026-08-16,date to YYYY-MM-DD
+45,A1043,order_date,04.06.2026,2026-06-04,date to YYYY-MM-DD
+46,A1044,order_date,14.05.2026,2026-05-14,date to YYYY-MM-DD
+48,A1046,order_date,Jul 16 2026,2026-07-16,date to YYYY-MM-DD
+51,A1049,order_date,May 13 2026,2026-05-13,date to YYYY-MM-DD
+52,A1050,order_date,13/11/2026,2026-11-13,date to YYYY-MM-DD
+53,A1051,order_date,15.04.2026,2026-04-15,date to YYYY-MM-DD
+54,A1052,order_date,Jan 19 2026,2026-01-19,date to YYYY-MM-DD
+55,A1053,order_date,Sep 1 2026,2026-09-01,date to YYYY-MM-DD
+57,A1055,order_date,Jan 7 2026,2026-01-07,date to YYYY-MM-DD
+59,A1057,order_date,02.12.2026,2026-12-02,date to YYYY-MM-DD
+62,A1060,order_date,26/11/2026,2026-11-26,date to YYYY-MM-DD
+63,A1004,order_date,25/06/2026,2026-06-25,date to YYYY-MM-DD
+64,A1011,order_date,04.06.2026,2026-06-04,date to YYYY-MM-DD
+63,A1004,(row),duplicate row,removed,exact duplicate removed
+64,A1011,(row),duplicate row,removed,exact duplicate removed

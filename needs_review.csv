@@ -1,0 +1,28 @@
+row,order_id,column,value,reason
+8,A1007,amount,46.99,no currency stated
+12,A1011,amount,43.09,no currency stated
+19,A1018,amount,"235,43",no currency stated
+24,A1023,amount,39.82,no currency stated
+26,A1025,amount,90.73,no currency stated
+32,A1030,amount,238.72,no currency stated
+36,A1034,amount,65.58,no currency stated
+39,A1037,amount,121.52,no currency stated
+41,A1039,amount,139.72,no currency stated
+43,A1041,amount,"28,95",no currency stated
+44,A1042,amount,"228,39",no currency stated
+47,A1045,amount,174.94,no currency stated
+48,A1046,amount,"179,46",no currency stated
+53,A1051,amount,"129,19",no currency stated
+54,A1052,amount,"155,62",no currency stated
+58,A1056,amount,219.21,no currency stated
+60,A1058,amount,47.27,no currency stated
+62,A1060,amount,115.66,no currency stated
+64,A1011,amount,43.09,no currency stated
+19,A1018,order_date,01/03/2026,ambiguous slash date (day/month or month/day?) - left as is
+33,A1031,order_date,04/11/2026,ambiguous slash date (day/month or month/day?) - left as is
+47,A1045,order_date,01/11/2026,ambiguous slash date (day/month or month/day?) - left as is
+56,A1054,order_date,01/04/2026,ambiguous slash date (day/month or month/day?) - left as is
+60,A1058,order_date,02/05/2026,ambiguous slash date (day/month or month/day?) - left as is
+61,A1059,order_date,12/05/2026,ambiguous slash date (day/month or month/day?) - left as is
+22,A1021,order_id,A1021,same order_id appears more than once with different data
+27,A1021,order_id,A1021,same order_id appears more than once with different data

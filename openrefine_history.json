@@ -1,0 +1,113 @@
+[
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "customer",
+    "expression": "value.trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "customer sütunundaki hücrelerde value.trim() ifadesini kullanarak metin dönüştürme"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "customer",
+    "expression": "value.replace(/[\\p{Zs}\\s]+/,' ')",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "customer sütunundaki hücrelerde value.replace(/[\\p{Zs}\\s]+/,' ') ifadesini kullanarak metin dönüştürme"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "customer",
+    "expression": "value.toTitlecase()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "customer sütunundaki hücrelerde value.toTitlecase() ifadesini kullanarak metin dönüştürme"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "email",
+    "expression": "grel:value.trim().toLowercase().replace(\" at \", \"@\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "email sütunundaki hücrelerde grel:value.trim().toLowercase().replace(\" at \", \"@\") ifadesini kullanarak metin dönüştürme"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "country",
+    "expression": "grel:with(value.trim().toLowercase(), v, if(or(v==\"uk\", v==\"u.k.\", v==\"united kingdom\"), \"United Kingdom\", if(or(v==\"us\", v==\"usa\", v==\"united states\"), \"United States\", if(or(v==\"de\", v==\"germany\"), \"Germany\", value.trim()))))",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "country sütunundaki hücrelerde ülke adlarını standartlaştırma"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "status",
+    "expression": "grel:value.trim().toLowercase().replace(\"canceled\", \"cancelled\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "status sütunundaki hücrelerde küçük harf ve cancelled yazımı"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "qty",
+    "expression": "grel:value.trim().toLowercase().replace(\"one\", \"1\").replace(\"two\", \"2\").replace(\"three\", \"3\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "qty sütunundaki yazıyla verilmiş sayıları rakama çevirme"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "baseColumnName": "amount",
+    "expression": "grel:if(value.toUppercase().contains(\"GBP\"), \"GBP\", if(value.toUppercase().contains(\"EUR\"), \"EUR\", if(or(value.contains(\"$\"), value.toUppercase().contains(\"USD\")), \"USD\", \"\")))",
+    "onError": "set-to-blank",
+    "newColumnName": "currency",
+    "columnInsertIndex": 9,
+    "description": "amount sütunundan currency sütunu oluşturma"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": { "facets": [], "mode": "row-based" },
+    "columnName": "amount",
+    "expression": "grel:if(isBlank(value), value, with(value.replace(/[^0-9,.]/, \"\"), v, if(and(v.contains(\",\"), not(v.contains(\".\"))), v.replace(\",\", \".\").toNumber(), v.replace(\",\", \"\").toNumber())))",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "amount sütununu sayıya çevirme"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "order_id",
+          "expression": "isBlank(value)",
+          "columnName": "order_id",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [ { "v": { "v": true, "l": "true" } } ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Satırları kaldır"
+  }
+]
